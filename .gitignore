@@ -1,0 +1,10 @@
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.pdb
+*.log
+.vscode/
+.DS_Store
+Thumbs.db
